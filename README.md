@@ -50,9 +50,9 @@
 <!-- PRODUCTIVE-TIME:START -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="./output/productive-dark.svg?v=202612260500">
-  <source media="(prefers-color-scheme: light)" srcset="./output/productive-light.svg?v=202612260500">
-  <img src="./output/productive-dark.svg?v=202612260500" alt="when am I most active" />
+  <source media="(prefers-color-scheme: dark)"  srcset="./output/productive-dark.svg?v=202612261728">
+  <source media="(prefers-color-scheme: light)" srcset="./output/productive-light.svg?v=202612261728">
+  <img src="./output/productive-dark.svg?v=202612261728" alt="when am I most active" />
 </picture>
 
 <!-- PRODUCTIVE-TIME:END -->
@@ -69,9 +69,9 @@
 <!-- STREAK:START -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="./output/streak-dark.svg?v=202612260500">
-  <source media="(prefers-color-scheme: light)" srcset="./output/streak-light.svg?v=202612260500">
-  <img src="./output/streak-dark.svg?v=202612260500" alt="commit streak" />
+  <source media="(prefers-color-scheme: dark)"  srcset="./output/streak-dark.svg?v=202612261728">
+  <source media="(prefers-color-scheme: light)" srcset="./output/streak-light.svg?v=202612261728">
+  <img src="./output/streak-dark.svg?v=202612261728" alt="commit streak" />
 </picture>
 
 <!-- STREAK:END -->
